@@ -6,5 +6,6 @@
     zapzap
     brave
     localsend
+    telegram-desktop
   ];
 }

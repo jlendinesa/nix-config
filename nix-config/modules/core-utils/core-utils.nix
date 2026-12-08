@@ -17,5 +17,7 @@
     fragments
     virtualbox
     megasync
+    bitwarden-desktop
+    rclone
   ];
 }

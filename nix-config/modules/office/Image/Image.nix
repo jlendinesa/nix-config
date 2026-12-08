@@ -5,6 +5,7 @@
   home.packages = with pkgs; [
     upscayl
     pinta
+    gimp
     (pkgs.runCommand "krita-wrapped" {
       nativeBuildInputs = [ makeWrapper ];
     } ''

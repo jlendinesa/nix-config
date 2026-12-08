@@ -3,6 +3,7 @@
   "io.github.flattool.Warehouse"
   "com.github.tchx84.Flatseal"
   "com.google.Chrome"
+  "app.zen_browser.zen"
   "it.mijorus.gearlever"
   "com.usebottles.bottles"
   "org.vinegarhq.Sober"

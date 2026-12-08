@@ -5,6 +5,10 @@
     ../aliases.nix
   ];
 
+  xdg.configFile."fish/conf.d/00-nix-path.fish".text = ''
+    fish_add_path -p $HOME/.nix-profile/bin /nix/var/nix/profiles/default/bin
+  '';
+
   programs.fish = {
     enable = true;
 

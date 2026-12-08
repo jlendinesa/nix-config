@@ -6,6 +6,8 @@
     weylus
     tailscale
     trayscale
+    proton-vpn
+    moonlight-qt
   ];
 
   services.trayscale.enable = false;
@@ -16,11 +18,17 @@
   programs.ssh = {
     enable = true;
     enableDefaultConfig = false;
-    settings."*" = {
-      AddKeysToAgent = "yes";
-      ServerAliveInterval = 60;
-      ServerAliveCountMax = 3;
+    settings = {
+      "*" = {
+        AddKeysToAgent = "yes";
+        ServerAliveInterval = 60;
+        ServerAliveCountMax = 3;
+      };
+      "rpi" = {
+        HostName = "192.168.1.44";
+        User = "jose";
+        IdentityFile = "~/.ssh/id_ed25519";
+      };
     };
   };
 }
-
