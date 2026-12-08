@@ -8,6 +8,19 @@
     trayscale
   ];
 
-  services.trayscale.enable = true;
+  services.trayscale.enable = false;
+
+  # Cliente y agente SSH gestionados declarativamente con Home Manager
+  services.ssh-agent.enable = true;
+
+  programs.ssh = {
+    enable = true;
+    enableDefaultConfig = false;
+    settings."*" = {
+      AddKeysToAgent = "yes";
+      ServerAliveInterval = 60;
+      ServerAliveCountMax = 3;
+    };
+  };
 }
 
