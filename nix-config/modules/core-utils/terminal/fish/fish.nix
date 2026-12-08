@@ -125,6 +125,9 @@
       # Desactivar el saludo por defecto de Fish
       set -g fish_greeting ""
 
+      # Ignorar recordatorios de fish-you-should-use para cls (clear)
+      set -gx YSU__IGNORED_GLOBAL_ALIASES "cls"
+
       # Variables de entorno y PATH portables para cualquier sistema
       if test -d $HOME/.spicetify
           fish_add_path $HOME/.spicetify
