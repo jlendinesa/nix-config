@@ -1,3 +1,5 @@
 # nix-config gitignore
 .idea
 *.appimage
+result
+result-*

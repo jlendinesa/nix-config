@@ -7,5 +7,5 @@
   "com.usebottles.bottles"
   "org.vinegarhq.Sober"
   "org.raspberrypi.rpi-imager"
-  "org.freedesktop.Platform.codecs-extra"
+  "org.freedesktop.Platform.codecs-extra//25.08-extra"
 ]

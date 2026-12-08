@@ -22,12 +22,9 @@
       url = "github:nix-community/nixGL";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-
-    # Stylix (only for WezTerm)
-    stylix.url = "github:danth/stylix";
   };
 
-  outputs = { nixpkgs, home-manager, nixgl, stylix, ... }@inputs:
+  outputs = { nixpkgs, home-manager, nixgl, ... }@inputs:
     let
       system = "x86_64-linux";
 

@@ -29,11 +29,11 @@ in
           mkdir -p $out/bin
           
           # Envolvemos el binario
-          makeWrapper ${pkgs.antigravity}/bin/antigravity $out/bin/antigravity
+          makeWrapper ${pkgs.antigravity-ide}/bin/antigravity-ide $out/bin/antigravity-ide
              
           # Copiamos todo el contenido de share del paquete original
-          if [ -d ${pkgs.antigravity}/share ]; then
-            cp -r ${pkgs.antigravity}/share $out/
+          if [ -d ${pkgs.antigravity-ide}/share ]; then
+            cp -r ${pkgs.antigravity-ide}/share $out/
             chmod -R +w $out/share
           fi
           
@@ -41,8 +41,8 @@ in
           for f in $out/share/applications/*.desktop; do
             # Reemplazar Exec con la ruta de nuestro binario envuelto
             substituteInPlace "$f" \
-              --replace-quiet "${pkgs.antigravity}/bin/antigravity" "$out/bin/antigravity" \
-              --replace-quiet "Exec=antigravity" "Exec=$out/bin/antigravity"
+              --replace-quiet "${pkgs.antigravity-ide}/bin/antigravity-ide" "$out/bin/antigravity-ide" \
+              --replace-quiet "Exec=antigravity-ide" "Exec=$out/bin/antigravity-ide"
             
             # Buscar cada nombre de icono en el archivo .desktop y reemplazarlo por su ruta absoluta
             grep -E "^Icon=" "$f" | cut -d= -f2 | while read -r icon_name; do

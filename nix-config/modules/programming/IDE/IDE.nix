@@ -7,9 +7,8 @@
   ];
 
   home.packages = with pkgs; [
-    jetbrains.pycharm-oss
     neovim
-    antigravity
+    antigravity-ide
     zed-editor
   ];
 }

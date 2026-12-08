@@ -48,6 +48,7 @@
     gnomeExtensions.removable-drive-menu
     gnomeExtensions.user-themes
     gnomeExtensions.workspace-indicator
+    gnomeExtensions.x11-gestures
     gnomeExtensions.dash-to-dock
     gnomeExtensions.blur-my-shell
     gnomeExtensions.gsconnect

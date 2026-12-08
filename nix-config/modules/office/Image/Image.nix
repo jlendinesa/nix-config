@@ -21,7 +21,7 @@
       
       # Ajustamos el acceso directo para que use nuestro binario envuelto
       substituteInPlace $out/share/applications/org.kde.krita.desktop \
-        --replace "Exec=krita" "Exec=$out/bin/krita"
+        --replace-fail "Exec=krita" "Exec=$out/bin/krita"
     '')
   ];
 }

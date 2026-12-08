@@ -15,7 +15,4 @@
   
   # Activar modulos
   gaming.steam.mode = "wrapped-mesa";
-
-  # Opciones base
-  targets.genericLinux.enable = true;
 }
