@@ -11,8 +11,6 @@
     # Agrega tus programas generales de programming aquí (por ejemplo: python3, gcc, etc.)
     docker
     opencode
+    gh
   ];
-
-  # GitHub CLI gestionado declarativamente con Home Manager
-  programs.gh.enable = true;
 }
