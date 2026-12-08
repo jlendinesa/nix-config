@@ -2,6 +2,7 @@
 
 {
   imports = [
+    ./browser.nix
     ./keyd.nix
     ./remote.nix
   ];

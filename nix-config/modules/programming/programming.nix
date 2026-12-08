@@ -12,6 +12,7 @@
     docker
     podman
     opencode
+    claude-code
     gh
   ];
 }
