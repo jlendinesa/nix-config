@@ -12,4 +12,7 @@
     docker
     opencode
   ];
+
+  # GitHub CLI gestionado declarativamente con Home Manager
+  programs.gh.enable = true;
 }
